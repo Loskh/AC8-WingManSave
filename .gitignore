@@ -1,0 +1,8 @@
+build/
+dlls/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.log
+wingman_save.ini
